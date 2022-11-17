@@ -6,7 +6,7 @@
   <img src="images/Modern_Doha.jpg" height = "650"></img>
 </p>
 
-Figura 01 Doha / Qatar [1](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias)
+Figura 01 Doha / Qatar [[1]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias)
 
 Nem só de rotas diretas vive o homem… E se eu quiser viajar do aeroporto de Confins (CFN) até Doha (DOH), será que existe uma rota direta conectando os dois aeroportos? Vamos achar a rota mais curta para essa viagem.
 
@@ -43,5 +43,11 @@ Nem só de rotas diretas vive o homem… E se eu quiser viajar do aeroporto de C
 | ------------------------------ | --- |
 | 40. CPA#Cidade do Panamá-PA-PA |
 | 41. LPT#Lisboa-AZ-PT           |
+
+Bem, mas e se eu pesquisasse nesses quarenta aeroportos que eu consigo chegar partindo de CFN, informações obtidas em [[2]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias)
+Com a lista de aeroportos, consigo fazer uma busca por cada um desses aeroportos pra tentar descobrir se algum deles tem uma rota direta pra DOH.
+Seleciono o primeiro aeroporto dessa minha lista de pesquisa e vou atrás de descobrir todas as rotas que partem dele, pra saber se alguma delas vai para DOH…
+Pesquisando, consigo ver que não existe uma rota partindo de Confins (CFN) que me leve até Doha (DOH). Eu marco que já verifiquei CFN, pra não correr o risco de verificá-lo novamente mais tarde e adiciono todas as rotas partindo de CFN pra que eu verifique mais tarde.
+Beleza, agora posso verificar o próximo aeroporto da minha lista, nesse caso Barreiras (BRR). Faço o mesmo processo que fiz anteriormente, primeiro verifico se alguma rota partindo dele me leva até o meu destino, até encontrar o aeroporto que tenha rota para Doha (DOH).
 
 <div>
