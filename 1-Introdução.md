@@ -58,7 +58,7 @@ Verificação concluída. Então sei que tem uma rota que me leva de Confins (CF
 
 Sabendo que o caminho, que encontrei, tem o menor número de conexões possível, podem ter outros caminhos com o mesmo número de conexões, mas o algoritmo de pesquisa em largura pára ao encontrar o primeiro deles.
 Com essas informações em mãos, parte-se para a pesquisa em Literatura, para depois implementar os códigos.
-
+teste
 ### Embasamento teórico
 
 Segundo Cormen, dado um grafo G = (V, E) e um vértice fonte s, a busca em largura explora sistematicamente as arestas de G para “descobrir” cada vértice que pode ser alcançado a partir de s. O algoritmo calcula a distância (menor número de arestas) de s até cada vértice que pode ser alcançado. Produz também uma “árvore de busca em largura” com raiz s que contém todos os vértices que podem ser alcançados. Para qualquer vértice v que pode ser alcançado de s, o caminho simples na árvore de busca em largura de s até v corresponde a um “caminho mínimo” de s a v em G, isto é, um caminho que contém o menor número de arestas. O algoritmo funciona em grafos dirigidos, bem como em grafos não dirigidos.
@@ -87,7 +87,5 @@ Antes de mostrar qualquer linha de código é importante entendermos como o algo
 <p align="center">
   <img src="images/Airports-network.gif" height = "530"></img>
 </p>
-
-
 
 <div>
