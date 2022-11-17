@@ -3,7 +3,7 @@
 <div align="justify">
 
 <p align="center">
-  <img src="images/Modern_Doha.jpg" height = "350"></img>
+  <img src="images/Modern_Doha.jpg" height = "550"></img>
 </p>
 
 
