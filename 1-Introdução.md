@@ -6,7 +6,7 @@
   <img src="images/Modern_Doha.jpg" height = "550"></img>
 </p>
 
-<p>      Fig. 01 Doha / Qatar [1] </p>
+Figura 01 Doha / Qatar [1](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias)
 
 - Texto
 <div>
