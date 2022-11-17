@@ -76,4 +76,13 @@ Segundo Martin GrandJean [[4]](https://github.com/MiliWerneck/grafo-aeroporto/wi
 1. Existe algum caminho que me leve do ponto A ao ponto B?
 2. Qual o caminho mínimo entre o ponto A e o ponto B?
 
+<p align="center">
+  <img src="images/airports-map.png" height = "300"></img>
+</p>
+
+
+<p align="center">
+  <img src="images/Airports-network.gif" height = "300"></img>
+</p>
+
 <div>
