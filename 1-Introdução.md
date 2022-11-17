@@ -6,6 +6,7 @@
   <img src="images/Modern_Doha.jpg" height = "550"></img>
 </p>
 
+> Fig. 01 Doha / Qatar [1]
 
 - Texto
 <div>
