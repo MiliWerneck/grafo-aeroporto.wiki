@@ -85,7 +85,9 @@ Segundo Martin GrandJean [[4]](https://github.com/MiliWerneck/grafo-aeroporto/wi
 Antes de mostrar qualquer linha de código é importante entendermos como o algoritmo funciona. Para isso, vamos tomar como base a imagem acima. Nela estão mapeados todos os aeroportos do mundo (vértices) assim como os vôos, ou rotas, que existem entre eles (arestas). A título de curiosidade, são 3.275 aeroportos e 37.153 rotas diretas, dados de 2016.
 
 <p align="center">
-  <img src="images/Airports-network.gif" height = "500"></img>
+  <img src="images/Airports-network.gif" height = "530"></img>
 </p>
+
+![Scrennshot](images/Airports-network.gif)
 
 <div>
