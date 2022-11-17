@@ -88,6 +88,6 @@ Antes de mostrar qualquer linha de código é importante entendermos como o algo
   <img src="images/Airports-network.gif" height = "530"></img>
 </p>
 
-![Scrennshot](images/Airports-network.gif)
+
 
 <div>
