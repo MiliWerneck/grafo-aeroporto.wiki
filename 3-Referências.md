@@ -9,6 +9,6 @@
 
 [5] Disponível em:https://openflights.org/ acesso em 02/11/2022.
 
-[6] Disponível em:https://en-m-wikipedia-org.translate.goog/wiki/Force-directed_graph_drawing?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=pt-BR acesso em 02/11/2022
+[6] Disponível em: [Force-directed graph drawing](https://en-m-wikipedia-org.translate.goog/wiki/Force-directed_graph_drawing?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=pt-BR) acesso em 02/11/2022
 
 [7] Algoritmos / Thomas H. Cormen... [et al.] ; [tradução Arlete Simille Marques]. - Rio de Janeiro : Elsevier, 2012. il. ISBN 978-85-352-3699-6
