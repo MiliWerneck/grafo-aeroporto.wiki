@@ -54,4 +54,24 @@ Pesquisando, consigo ver que não existe uma rota partindo de Confins (CFN) que 
 
 Beleza, agora posso verificar o próximo aeroporto da minha lista, nesse caso Barreiras (BRR). Faço o mesmo processo que fiz anteriormente, primeiro verifico se alguma rota partindo dele me leva até o meu destino, até encontrar o aeroporto que tenha rota para Doha (DOH).
 
+Verificação concluída. Então sei que tem uma rota que me leva de Confins (CFN) pra  São Paulo (GRU) e de lá tem um vôo que me leva pra Doha (DOH), que por sinal é o único vôo partindo do Brasil para Doha, informações obtidas em [[3]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias), logo minha programação ficará mais simples.
+
+Sabendo que o caminho, que encontrei, tem o menor número de conexões possível, podem ter outros caminhos com o mesmo número de conexões, mas o algoritmo de pesquisa em largura pára ao encontrar o primeiro deles.
+Com essas informações em mãos, parte-se para a pesquisa em Literatura, para depois implementar os códigos.
+
+### Embasamento teórico
+
+Segundo Cormen, dado um grafo G = (V, E) e um vértice fonte s, a busca em largura explora sistematicamente as arestas de G para “descobrir” cada vértice que pode ser alcançado a partir de s. O algoritmo calcula a distância (menor número de arestas) de s até cada vértice que pode ser alcançado. Produz também uma “árvore de busca em largura” com raiz s que contém todos os vértices que podem ser alcançados. Para qualquer vértice v que pode ser alcançado de s, o caminho simples na árvore de busca em largura de s até v corresponde a um “caminho mínimo” de s a v em G, isto é, um caminho que contém o menor número de arestas. O algoritmo funciona em grafos dirigidos, bem como em grafos não dirigidos.
+
+A busca em largura tem esse nome porque expande a fronteira entre vértices descobertos e não descobertos uniformemente ao longo da extensão da fronteira. Isto é, o algoritmo descobre todos os vértices à distância k de s, antes de descobrir quaisquer vértices à distância k + 1.
+
+Para controlar o progresso, a busca em largura pinta cada vértice de branco, cinza ou preto. No início, todos os vértices são brancos, e mais tarde eles podem se tornar cinzas e depois pretos.
+
+Após a inicialização, a busca em largura nunca pinta um vértice de branco e, assegura-se que cada vértice seja colocado na fila no máximo uma vez, e portanto, é retirado da fila no máximo uma vez. As operações de enfileirar e desenfileirar demoram o tempo O(1) e, assim, o tempo total dedicado a operações de fila é O(V). Como o procedimento varre a lista de adjacências de cada vértice somente quando o vértice é desenfileirado, varre cada linha de adjacências no máximo uma vez. Visto que a soma dos comprimentos de todas as listas de adjacências é Q(E), o tempo total gasto na varredura das listas de adjacências é O(E). A sobrecarga de inicialização é O(V) e, portanto, o tempo de execução total do procedimento BFS é O(V + E). Assim, a busca em largura é executada em tempo linear em relação ao tamanho da representação por lista de adjacências de G.
+
+### Exemplo da Literatura
+
+Segundo Martin GrandJean [[4]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias), a pesquisa em largura (em inglês, breadth-first search ou BFS) é um dos algoritmos mais simples para realizar uma busca num grafo e serve como base para muitos outros algoritmos de grafos. Por meio dele conseguimos responder a duas perguntas:
+1.Existe algum caminho que me leve do ponto A ao ponto B?
+2.Qual o caminho mínimo entre o ponto A e o ponto B?
 <div>
