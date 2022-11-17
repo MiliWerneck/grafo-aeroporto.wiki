@@ -72,6 +72,8 @@ Após a inicialização, a busca em largura nunca pinta um vértice de branco e,
 ### Exemplo da Literatura
 
 Segundo Martin GrandJean [[4]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias), a pesquisa em largura (em inglês, breadth-first search ou BFS) é um dos algoritmos mais simples para realizar uma busca num grafo e serve como base para muitos outros algoritmos de grafos. Por meio dele conseguimos responder a duas perguntas:
-1.Existe algum caminho que me leve do ponto A ao ponto B?
-2.Qual o caminho mínimo entre o ponto A e o ponto B?
+
+1. Existe algum caminho que me leve do ponto A ao ponto B?
+2. Qual o caminho mínimo entre o ponto A e o ponto B?
+3.
 <div>
