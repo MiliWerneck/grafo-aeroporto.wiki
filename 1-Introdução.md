@@ -88,4 +88,33 @@ Antes de mostrar qualquer linha de código é importante entendermos como o algo
   <img src="images/Airports-network.gif" height = "530"></img>
 </p>
 
+ Este “mapa” é o resultado da aplicação de um algoritmo de layout direcionado à força [[6]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias) em um gráfico de 3.275 aeroportos (37.153 rotas únicas – o total ponderado é maior porque muitas companhias aéreas fazem a mesma rota), baseado em [[OpenFlights]](https://github.com/MiliWerneck/grafo-aeroporto/wiki/3-Refer%C3%AAncias) dados.
+
+
+Com esse algoritmo é possível descobrir se existe alguma rota no grafo, entre o aeroporto de origem e de destino, percorrendo o menor caminho, ou seja, o caminho com menos passos intermediários (nesse caso, rota com menos conexões).
+
+### Modelagem matemática
+
+O modelo matemático para o problema de caminho mais curto do nó 1 ao nó n de um grafo G = (N,E), N = {1, 2, ..., n}.
+
+> Variáveis:
+
+xij pertence {0,1} -> ativação, ou não do arco (i, j)
+
+> Parâmetros:
+
+cij ->  custo unitário do fluxo em (i, j)
+S(j) -> é o conjunto dos nós sucessores de j
+P(j) ->  é o conjunto dos nós predecessores de j
+
+> Função Objetivo:
+
+![Scrennshot](images/eq%2001.png)
+
+> Restrições:
+
+![Scrennshot](images/eq%2002.png)
+
+
+
 <div>
