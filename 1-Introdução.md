@@ -104,7 +104,9 @@ xij pertence {0,1} -> ativação, ou não do arco (i, j)
 > Parâmetros:
 
 cij ->  custo unitário do fluxo em (i, j)
+
 S(j) -> é o conjunto dos nós sucessores de j
+
 P(j) ->  é o conjunto dos nós predecessores de j
 
 > Função Objetivo:
@@ -115,6 +117,26 @@ P(j) ->  é o conjunto dos nós predecessores de j
 
 ![Scrennshot](images/eq%2002.png)
 
+Para resolução do problema de caminho mínimo, existem algoritmos alternativos mais simples e mais eficientes do que o método simplex.
 
+## Algoritmo de Dijkstra e Floyd Warshall para caminhos mínimos
+
+> O algoritmo de Dijkstra é um algoritmo guloso, que busca uma solução para o problema do caminho mínimo de origem única. Funciona em grafos orientados e não orientados, no entanto, todas as arestas devem ter custos não negativos.
+
+> Floyd Warshall Algorithm é um exemplo de programação dinâmica, de algoritmo de caminho mais curto com todos os pares, o que significa que calcula o caminho mais curto entre todos os pares de nós.
+
+Complexidades de tempo:
+
+- Complexidade de tempo do algoritmo de Dijkstra: O (E + log V)
+
+- Complexidade de tempo de Floyd Warshall: O (V3 )
+
+Outros pontos:
+
+- Podemos usar o algoritmo de caminho mais curto de Dijskstra para encontrar todos os caminhos mais curtos de pares, executando-o para cada vértice. Mas a complexidade de tempo disso seria O (VE + Log V), que pode ir (V 3 Log V) no pior caso.
+
+- Outro fator importante de diferenciação entre os algoritmos é o seu trabalho em sistemas distribuídos. Ao contrário do algoritmo de Dijkstra, Floyd Warshall pode ser implementado em um sistema distribuído, tornando-o adequado para estruturas de dados como Graph of Graphs (usado em mapas).
+
+- Por último, Floyd Warshall funciona para arestas negativas, mas nenhum ciclo negativo , enquanto o algoritmo de Dijkstra não funciona para arestas negativas.
 
 <div>
